@@ -160,8 +160,8 @@ Setup guides for more clients (Antigravity, ChatGPT and others) are in the [docs
 
 ## Limits
 
-- **Sign-in connections (Claude, ChatGPT, Codex login):** 60 tool calls per minute and 600 per hour for each connection, and up to 3 scrapes running at once across all your connectors. Each connection has a daily limit of 10,000 credits per UTC day by default, adjustable up to 100,000 under [Connected apps](https://app.scrapier.io/dashboard/connected-apps).
-- **API keys:** the same limits as the REST API; see [Rate limits](https://docs.scrapier.io/rate-limits/). On a 429, wait and retry.
+- **Sign-in connections (Claude, ChatGPT, Codex login) and API keys:** the same limits as the REST API: no per-minute or hourly limit, and up to 8 scrapes at once per account on every paid plan (5 on Free). See [Rate limits](https://docs.scrapier.io/rate-limits/). On a 429, wait and retry.
+- **Optional daily limit:** a sign-in connection has no daily credit limit unless you set one under [Connected apps](https://app.scrapier.io/dashboard/connected-apps).
 
 ## Safety
 
